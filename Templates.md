@@ -21,7 +21,7 @@ You can also execute python statements before evaluating each element by inserti
 §{iterable:vname;statement_1;statement_2;statement_3:expr}
 ```
 ## Evaluate a file with @{}
-`@{file}` evaluates a template file with the current python scope. The filename musn't contain the colon character `:` otherwise the engine thinks that it's a loop (see below).
+`@{file}` evaluates a template file with the current python scope. The filename musn't contain the colon character `:` otherwise the engine thinks that it's a loop (see below). If the specified name doesn't end with `.html` this extension is automatically appended.
 
 ## Evaluate a file in loop with @{::}
 `@{iterable:vname:file}` evaluates a template file for each element of `iterable`, storing the current element in a variable named after the value of `vname`.
